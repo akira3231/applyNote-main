@@ -1,2 +1,2 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","1231","should fetch agreements from API and display them correctly","Agreements - CRUD Operations","2026-12-03","failed","2026-12-03","","Read Agreements","",""
+"","746","should fetch agreements from API and display them correctly","Agreements - CRUD Operations","2026-12-03","failed","2026-12-03","","Read Agreements","",""
