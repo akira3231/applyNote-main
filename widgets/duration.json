@@ -1,1 +1,1 @@
-[{"uid":"ce96cdd36ead54a2","name":"should fetch agreements from API and display them correctly","time":{"start":1798840896269,"stop":1798840897482,"duration":1213},"status":"failed","severity":"normal"}]
+[{"uid":"b03b83b7d2181029","name":"should apply filters correctly for Audit Logs","time":{"start":1798887673141,"stop":1798887673779,"duration":638},"status":"broken","severity":"normal"},{"uid":"c01b0b485b6ddc6c","name":"should reset filters for Audit Logs","time":{"start":1798887673779,"stop":1798887673780,"duration":1},"status":"skipped","severity":"normal"}]

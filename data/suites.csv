@@ -1,2 +1,3 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","1213","should fetch agreements from API and display them correctly","Agreements - CRUD Operations","2027-01-01","failed","2027-01-01","","Read Agreements","",""
+"","638","should apply filters correctly for Audit Logs","","2027-01-02","broken","2027-01-02","","Audit Logs Test Suite","",""
+"","1","should reset filters for Audit Logs","","2027-01-02","skipped","2027-01-02","","Audit Logs Test Suite","",""
